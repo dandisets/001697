@@ -2960,6 +2960,8 @@ job-261110b4854c	derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-age
 job-261110b4854c	derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-aged-mice_ses-after_ecephys/pipeline-aind+ephys/job-261110b4854c/logs/nextflow.log	f054cad4-24d8-4f27-9567-d0380ee224bd
 job-26112407e7a4	derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-aged-mice_ses-after_ecephys/pipeline-aind+ephys/job-26112407e7a4/dataset_description.json	a2c68a28-03ee-4101-8f6d-51e02d1a5d9c
 job-261124ccfd28	derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-aged-mice_ses-after_ecephys/pipeline-aind+ephys/job-261124ccfd28/dataset_description.json	90fa2780-06aa-4ff2-af0f-c7a363460df8
+job-261124ccfd28	derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-aged-mice_ses-after_ecephys/pipeline-aind+ephys/job-261124ccfd28/logs/job-30688989_slurm.log	8a5e4e6b-a7d3-49f6-a7f7-cced749f7801
+job-261124ccfd28	derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-aged-mice_ses-after_ecephys/pipeline-aind+ephys/job-261124ccfd28/logs/nextflow.log	81913f2c-3e0f-40bb-b5c7-0ac21a6b930e
 job-261124d17789	derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-aged-mice_ses-after_ecephys/pipeline-aind+ephys/job-261124d17789/dataset_description.json	4a2ea284-c192-4460-8485-0f30928c4039
 job-260705f818d6	derivatives/dandisets-001/dandiset-001428/sub-aged-mouse/sub-aged-mouse_ses-after_ecephys/pipeline-aind+ephys/job-260705f818d6/dataset_description.json	c6777db7-0e00-4423-9b21-2e295c973fca
 job-260705f818d6	derivatives/dandisets-001/dandiset-001428/sub-aged-mouse/sub-aged-mouse_ses-after_ecephys/pipeline-aind+ephys/job-260705f818d6/derivatives/59b4c4d1-a155-45e1-af1e-77c21d257b11_block0_recording1.nwb	3abeb19d-7ad4-4e42-b2e7-20d44b83719a

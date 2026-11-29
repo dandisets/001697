@@ -1,0 +1,823 @@
+{
+   "object_type": "Quality control",
+   "describedBy": "https://raw.githubusercontent.com/AllenNeuralDynamics/aind-data-schema/main/src/aind_data_schema/core/quality_control.py",
+   "schema_version": "2.4.2",
+   "metrics": [
+      {
+         "object_type": "QC metric",
+         "name": "Raw data block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Raw data",
+         "value": {
+            "value": "",
+            "options": [
+               "Normal",
+               "No spikes",
+               "Noisy"
+            ],
+            "status": [
+               "Pass",
+               "Fail",
+               "Fail"
+            ],
+            "type": "dropdown"
+         },
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pending",
+               "timestamp": "2026-11-29T07:27:25.676234-05:00"
+            }
+         ],
+         "description": "This metric displays raw data snippets for both for AP and LFP streams. Check out the snippets for abnormal noise or lack of spikes.",
+         "reference": "quality_control/block0_acquisition-ElectricalSeries/traces_raw.png",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null
+      },
+      {
+         "object_type": "QC metric",
+         "name": "PSD block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Raw data",
+         "value": {
+            "value": "",
+            "options": [
+               "No contamination",
+               "High frequency contamination",
+               "Line contamination"
+            ],
+            "status": [
+               "Pass",
+               "Fail",
+               "Fail"
+            ],
+            "type": "dropdown"
+         },
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pass",
+               "timestamp": "2026-11-29T07:27:25.676234-05:00"
+            }
+         ],
+         "description": "This metric displays the power spectral density (PSD) of raw data. PDSs are computed by channel and shown as lines or map (by channel depth). Use the plots to spot contamination from high-frequency or line noise sources.",
+         "reference": "quality_control/block0_acquisition-ElectricalSeries/psd.png",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null
+      },
+      {
+         "object_type": "QC metric",
+         "name": "RMS block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Raw data",
+         "value": {
+            "value": "",
+            "options": [
+               "Good",
+               "No out channels detected"
+            ],
+            "status": [
+               "Pass",
+               "Fail"
+            ],
+            "type": "dropdown"
+         },
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pass",
+               "timestamp": "2026-11-29T07:27:25.676234-05:00"
+            }
+         ],
+         "description": "This metric shows the noise levels (RMS) by depth for each channel, computed from the raw and preprocessed data. It also includes a summary of channel labels (after bad channel detection). Use this metric to check if out-of-brain channels are visible (lower RMS values at the top of the probe), but not labeled as 'out'.",
+         "reference": "quality_control/block0_acquisition-ElectricalSeries/rms.png",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null
+      },
+      {
+         "object_type": "QC metric",
+         "name": "Probe Drift - block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Raw data",
+         "value": {
+            "value": "",
+            "options": [
+               "Good",
+               "High drift",
+               "Bad drift estimation"
+            ],
+            "status": [
+               "Pass",
+               "Fail",
+               "Fail"
+            ],
+            "type": "dropdown"
+         },
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pending",
+               "timestamp": "2026-11-29T07:27:51.477025-05:00"
+            }
+         ],
+         "description": "This metric shows a rastermap of the recording with overlaid estimated motion. Use this metric to spot high drifts or bad drift estimation.",
+         "reference": "quality_control/block0_acquisition-ElectricalSeries/drift_map.png",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null
+      },
+      {
+         "object_type": "QC metric",
+         "name": "Unit Metrics Yield - block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Processing",
+         "value": {
+            "value": "",
+            "options": [
+               "Good",
+               "Low Yield",
+               "High Noise"
+            ],
+            "status": [
+               "Pass",
+               "Fail",
+               "Fail"
+            ],
+            "type": "dropdown"
+         },
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pending",
+               "timestamp": "2026-11-29T07:27:51.482014-05:00"
+            }
+         ],
+         "description": "This metric displays a summary of spike sorted units, including distributions of key quality and template metrics and depth profiles of amplitude and firing rate. Use this metric to report a low yield of units or a disproportionate number of noise units. ",
+         "reference": "quality_control/block0_acquisition-ElectricalSeries/unit_yield.png",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null
+      },
+      {
+         "object_type": "QC metric",
+         "name": "Firing rate - block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Processing",
+         "value": {
+            "value": "",
+            "options": [
+               "No problems detected",
+               "Seizure",
+               "Firing Rate Gap"
+            ],
+            "status": [
+               "Pass",
+               "Fail",
+               "Fail"
+            ],
+            "type": "dropdown"
+         },
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pending",
+               "timestamp": "2026-11-29T07:27:52.561438-05:00"
+            }
+         ],
+         "description": "This metric shows the population firing rate across the entire recording. Use this metric to spot abnormal seizure-like activity or firing rate gaps, which could result from hardware failures diring acquisition.",
+         "reference": "quality_control/block0_acquisition-ElectricalSeries/firing_rate.png",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null
+      },
+      {
+         "object_type": "QC metric",
+         "name": "Auto Curation Summary - block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Processing",
+         "value": {
+            "value": "",
+            "options": [
+               "Good",
+               "Low yield",
+               "Review needed"
+            ],
+            "status": [
+               "Pass",
+               "Fail",
+               "Fail"
+            ],
+            "type": "dropdown"
+         },
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pending",
+               "timestamp": "2026-11-29T07:27:52.687462-05:00"
+            }
+         ],
+         "description": "This metric summarises the outputs of the automatic curation step, showing the overlap of 'good' units identified by each method (Default QC, UnitRefine, Bombcell) and the number of merge groups proposed by SLAy.",
+         "reference": "quality_control/block0_acquisition-ElectricalSeries/curation_summary.png",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null
+      },
+      {
+         "object_type": "Curation metric",
+         "name": "Sorting Curation - block0_acquisition-ElectricalSeries",
+         "modality": {
+            "name": "Extracellular electrophysiology",
+            "abbreviation": "ecephys"
+         },
+         "stage": "Processing",
+         "value": [
+            {
+               "supported_versions": [
+                  "1",
+                  "2"
+               ],
+               "format_version": "2",
+               "unit_ids": [
+                  1,
+                  5,
+                  16,
+                  17,
+                  25,
+                  27,
+                  29,
+                  36,
+                  38,
+                  41,
+                  46,
+                  50,
+                  52,
+                  53,
+                  56,
+                  57,
+                  64,
+                  69,
+                  70,
+                  71,
+                  73,
+                  77,
+                  81,
+                  82,
+                  83,
+                  84,
+                  85,
+                  87,
+                  91,
+                  92,
+                  93,
+                  97,
+                  99,
+                  101,
+                  103,
+                  106,
+                  107,
+                  114,
+                  115,
+                  118,
+                  120,
+                  125,
+                  128,
+                  129,
+                  130,
+                  131,
+                  132,
+                  135,
+                  136,
+                  139,
+                  140,
+                  141,
+                  142,
+                  143,
+                  144
+               ],
+               "label_definitions": {
+                  "quality": {
+                     "name": "quality",
+                     "label_options": [
+                        "good",
+                        "MUA",
+                        "noise"
+                     ],
+                     "exclusive": true
+                  }
+               },
+               "manual_labels": [
+                  {
+                     "unit_id": 1,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 5,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 16,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 17,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 27,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 29,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 36,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 38,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 41,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 46,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 52,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 53,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 56,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 57,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 64,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 69,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 70,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 71,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 73,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 82,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 83,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 84,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 85,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 87,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 91,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 92,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 93,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 97,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 99,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 101,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 103,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 106,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 107,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 118,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 120,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 125,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 128,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 129,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 130,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 131,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 132,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 135,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 136,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 139,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 140,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 141,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 142,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  },
+                  {
+                     "unit_id": 144,
+                     "labels": {
+                        "quality": [
+                           "noise"
+                        ]
+                     }
+                  }
+               ],
+               "removed": [
+                  1,
+                  5,
+                  16,
+                  17,
+                  27,
+                  29,
+                  36,
+                  38,
+                  41,
+                  46,
+                  52,
+                  53,
+                  56,
+                  57,
+                  64,
+                  69,
+                  70,
+                  71,
+                  73,
+                  82,
+                  83,
+                  84,
+                  85,
+                  87,
+                  91,
+                  92,
+                  93,
+                  97,
+                  99,
+                  101,
+                  103,
+                  106,
+                  107,
+                  118,
+                  120,
+                  125,
+                  128,
+                  129,
+                  130,
+                  131,
+                  132,
+                  135,
+                  136,
+                  139,
+                  140,
+                  141,
+                  142,
+                  144
+               ],
+               "merges": [],
+               "splits": []
+            }
+         ],
+         "status_history": [
+            {
+               "object_type": "QC status",
+               "evaluator": "",
+               "status": "Pass",
+               "timestamp": "2026-11-29T07:27:52.687462-05:00"
+            }
+         ],
+         "description": "This metric renders the SpikeInterface GUI through the AIND ephys portal. You can use the GUI to curate spike sorting results (label, remove, merge, split). Use the 'Submit to parent' button to submit the curation data to the QC Portal.",
+         "reference": "https%3A//ephys.allenneuraldynamics.org/ephys_gui_app%3Fanalyzer_path%3D%7Bderived_asset_location%7D/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr",
+         "tags": {
+            "probe": "block0_acquisition-ElectricalSeries"
+         },
+         "evaluated_assets": null,
+         "type": "Spike sorting curation",
+         "curation_history": [
+            {
+               "object_type": "Curation history",
+               "curator": "Ephys pipeline",
+               "timestamp": "2026-11-29T07:27:52.687462-05:00"
+            }
+         ]
+      }
+   ],
+   "key_experimenters": null,
+   "notes": null,
+   "default_grouping": [
+      "probe",
+      "stage"
+   ],
+   "allow_tag_failures": [],
+   "status": {
+      "probe:block0_acquisition-ElectricalSeries": "Pending",
+      "ecephys": "Pending",
+      "Processing": "Pending",
+      "Raw data": "Pending"
+   }
+}

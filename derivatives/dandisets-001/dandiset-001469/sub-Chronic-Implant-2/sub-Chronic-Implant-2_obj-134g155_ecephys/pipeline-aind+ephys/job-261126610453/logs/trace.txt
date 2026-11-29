@@ -1,0 +1,13 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	5d/d56140	30816328	save_provenance (provenance)	COMPLETED	0	2026-11-28 05:32:02.562	8m 37s	33ms	20.4%	3.3 MB	5.7 MB	218.9 KB	127.4 KB
+2	7e/ec3cd9	30816326	job_dispatch (job-dispatch)	COMPLETED	0	2026-11-28 05:32:01.406	10m 8s	34.2s	80.0%	3.1 GB	3.5 GB	37 MB	748.7 KB
+3	c5/b5ef34	30817285	nwb_ecephys (nwb-ecephys)	COMPLETED	0	2026-11-28 05:42:10.489	53m 29s	2m 38s	3.6%	7.5 GB	10.1 GB	54.8 MB	70 MB
+4	66/932a19	30817284	preprocessing (preprocessing)	COMPLETED	0	2026-11-28 05:42:10.200	2h 26m 45s	1m 27s	90.6%	6.6 GB	15.8 GB	91.4 MB	75.9 MB
+5	bd/49c2c1	30829784	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-28 08:08:55.487	10h 33m 30s	4m 15s	15.6%	11.7 GB	39.8 GB	330.2 MB	1.1 GB
+6	4c/31153c	30885927	postprocessing (postprocessing)	COMPLETED	0	2026-11-28 18:42:27.232	1h 42m 50s	3m 3s	31.7%	4.4 GB	11.8 GB	159.9 MB	929.8 MB
+7	8c/f2c55f	30894829	curation (curation)	COMPLETED	0	2026-11-28 20:25:19.089	1m 29s	9.1s	57.5%	776.1 MB	2.9 GB	272.3 MB	14.5 MB
+8	4e/ceb66b	30895019	visualization (visualization)	COMPLETED	0	2026-11-28 20:26:48.436	36m 19s	4.8s	37.4%	178 MB	621.6 MB	84.3 MB	601.6 KB
+9	18/2f4a3c	30899149	results_collector (result-collector)	COMPLETED	0	2026-11-28 21:03:10.469	9h 36m 18s	16.5s	15.3%	210.7 MB	533.7 MB	240.3 MB	200.2 MB
+10	23/17a1db	30899148	quality_control (quality-control)	COMPLETED	0	2026-11-28 21:03:09.761	10h 24m 49s	33.5s	51.3%	2.1 GB	3.6 GB	3.1 GB	4.5 MB
+11	bd/c37f70	30942554	nwb_units (nwb-units)	COMPLETED	0	2026-11-29 06:39:28.559	56m	4.4s	51.5%	357.7 MB	1.4 GB	113.3 MB	78.5 MB
+12	eb/3b6dd6	30945081	quality_control_collector (qc-collector)	COMPLETED	0	2026-11-29 07:27:58.597	7m 35s	921ms	54.5%	3.4 MB	5.7 MB	11.3 MB	3.8 MB
